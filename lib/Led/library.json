@@ -1,0 +1,8 @@
+{
+  "name": "Led",
+  "version": "1.0.0",
+  "description": "Reusable LED abstraction for Arduino/ESP8266",
+  "frameworks": "arduino",
+  "platforms": "espressif8266",
+  "headers": "Led.h"
+}
