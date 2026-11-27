@@ -1,0 +1,117 @@
+:root {
+  color-scheme: dark;
+  --accent: #1fdbb7;
+  --surface: #12201e;
+  --surface-on: #0d3a33;
+  --border: #2b4a45;
+  --text: #e8fbf7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+  background: #050807;
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+main {
+  width: min(32rem, 100%);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: .08em;
+  color: var(--accent);
+}
+
+.subtitle {
+  margin: .4rem 0 2rem;
+  opacity: .65;
+}
+
+.leds {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.1rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .45);
+  transition: background .25s ease, border-color .25s ease, transform .15s ease;
+}
+
+.card.on {
+  background: var(--surface-on);
+  border-color: var(--accent);
+}
+
+.card h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.badge {
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: .7rem;
+  letter-spacing: .1em;
+  opacity: .8;
+}
+
+.card.on .badge {
+  color: #05231d;
+  background: var(--accent);
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.controls {
+  display: flex;
+  gap: .5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: .6rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: #1c2f2b;
+  color: var(--text);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+  transition: background .2s ease, transform .1s ease;
+}
+
+button:hover { background: #2a4640; }
+button:active { transform: scale(.96); }
+button.on:hover { background: #146b5c; }
+button.off:hover { background: #5c2a2a; }
+
+.status {
+  margin-top: 1.5rem;
+  min-height: 1.2rem;
+  font-size: .8rem;
+  opacity: .6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card, button { transition: none; }
+}
