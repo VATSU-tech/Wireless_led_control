@@ -1,0 +1,11 @@
+{
+  "name": "WebLed",
+  "version": "1.0.0",
+  "description": "Modular ESP8266 web LED controller with REST API and LittleFS static files",
+  "frameworks": "arduino",
+  "platforms": "espressif8266",
+  "headers": "WebLed.h",
+  "dependencies": {
+    "Led": "*"
+  }
+}
